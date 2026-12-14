@@ -2,4 +2,4 @@
 [![Pro Services](https://img.shields.io/badge/PRO-Services-green)](https://github.com/OpenIdentityPlatform/.github/wiki/Approved-Vendor-List)
 [![Ideas](https://img.shields.io/badge/💡-Ideas-violet)](https://github.com/orgs/OpenIdentityPlatform/discussions/5)
 [![Open Identity Platform](https://www.openidentityplatform.org/assets/img/oip-star.png?ver4)](https://github.com/OpenIdentityPlatform)
-[![Sponsors](https://opencollective.com/OpenIdentityPlatform/sponsors.svg)](https://opencollective.com/OpenIdentityPlatform) [![Backers](https://opencollective.com/OpenIdentityPlatform/backers.svg)](https://opencollective.com/OpenIdentityPlatform)
+[![Sponsors](https://opencollective.com/OpenIdentityPlatform/sponsors.svg)](https://opencollective.com/OpenIdentityPlatform)
